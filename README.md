@@ -2,3 +2,4 @@
 
 # add memebers profiles
 
+- git@github.com:mo-adel-tronic/barber-demo.git
